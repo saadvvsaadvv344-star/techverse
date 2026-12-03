@@ -1,9 +1,9 @@
 {
  "phase": "resting",
- "cycle_started": "2026-12-02T06:48:36+00:00",
+ "cycle_started": "2026-12-03T11:39:51+00:00",
  "last_subject": "Information security audit",
- "cycle_ended": "2026-12-02T06:58:29+00:00",
- "cycles": 1726,
+ "cycle_ended": "2026-12-03T11:50:38+00:00",
+ "cycles": 1749,
  "published": 44,
- "last_review": 1795654605.926412
+ "last_review": 1796281952.974169
 }
